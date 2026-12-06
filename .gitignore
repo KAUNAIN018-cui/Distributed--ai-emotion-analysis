@@ -26,3 +26,8 @@ performance_chart.png
 *.log
 .DS_Store
 Thumbs.db
+
+# Vercel CLI link
+.vercel/
+
+.vercel

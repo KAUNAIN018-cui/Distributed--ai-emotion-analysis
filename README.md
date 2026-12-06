@@ -1,12 +1,12 @@
 # Distributed AI Emotion Analysis System
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml) <!-- TODO: replace OWNER/REPO after the repo is published -->
+[![CI](https://github.com/KAUNAIN018-cui/Distributed--ai-emotion-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/KAUNAIN018-cui/Distributed--ai-emotion-analysis/actions/workflows/ci.yml)
 
 A full-stack app that classifies short text messages as **Positive, Negative or Neutral** and compares a
 **serial** run against a **parallel MPI** run, with speedup, per-processor timelines and a scalability benchmark.
 Built for a Parallel & Distributed Computing course, then extended with a REST API, run history and CI.
 
-> Live demo: TODO (not deployed yet, see [Deployment](#deployment)).
+> **Live demo:** https://distributed-ai-emotion-analysis-sys.vercel.app (Vercel, serial mode: serverless hosts have no MPI, and run history lives in `/tmp` so it resets on cold starts. Run locally for parallel MPI.)
 
 ## The problem
 
