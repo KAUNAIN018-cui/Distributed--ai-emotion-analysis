@@ -1,0 +1,5 @@
+# API + core: everything `uvicorn backend.app:app` needs. Works without MPI (serial-only mode).
+fastapi==0.136.1
+uvicorn[standard]==0.47.0
+pydantic==2.13.4
+vaderSentiment==3.3.2

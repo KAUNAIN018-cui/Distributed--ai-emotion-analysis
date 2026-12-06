@@ -1,0 +1,28 @@
+# Node
+node_modules/
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Env files (keep the example)
+.env
+.env.*
+!.env.example
+
+# Local data
+data/*.db
+data/*.db-*
+
+# Generated / OS
+performance_chart.png
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Parallel runs and the CLI (main.py). Needs an MPI runtime too: MS-MPI on Windows, OpenMPI/MPICH on Linux.
+-r requirements.txt
+mpi4py==4.1.2
+matplotlib==3.10.9
+colorama==0.4.6

@@ -1,0 +1,12 @@
+node_modules
+dist
+.venv
+venv
+.git
+.github
+**/__pycache__
+.env
+.env.*
+data/*.db
+src
+*.md

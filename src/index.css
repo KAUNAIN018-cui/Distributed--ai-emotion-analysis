@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Design tokens: one warm-neutral surface, one accent (parallel / primary action),
+   a neutral for serial, and three sentiment colours. All pass WCAG AA on white. */
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  --color-paper: #f5f4f0;
+  --color-surface: #ffffff;
+  --color-sunken: #f0eee9;
+  --color-line: #e2dfd8;
+  --color-line-strong: #c9c5bc;
+  --color-ink: #1b1a17;
+  --color-muted: #5f5b54;
+  --color-faint: #8a857c;
+
+  --color-accent: #3346c8;
+  --color-accent-hover: #2735a3;
+  --color-accent-soft: #eceefb;
+  --color-serial: #57534e;
+
+  --color-pos: #157a3e;
+  --color-pos-soft: #e7f4ec;
+  --color-neg: #b4233c;
+  --color-neg-soft: #fbe9ec;
+  --color-neu: #6b675f;
+  --color-neu-soft: #efede8;
+  --color-warn: #8a5a00;
+  --color-warn-soft: #fdf3dc;
+}
+
+:root {
+  color-scheme: light;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}
